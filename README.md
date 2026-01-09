@@ -21,12 +21,7 @@ The system enables threat detection, automated response, and visualization of at
 - Linux (Ubuntu)
 - Nginx
 - Python (log parsing, enrichment, aggregation)
-- Cloud Platform (Azure / AWS)
-- SIEM (Azure Sentinel / Elastic / Splunk)
-- SOAR (Sentinel Playbooks / Logic Apps)
-- KQL / Log Query Language
-- Git & GitHub
-
+- Cloud Platform (Azure)
 ---
 
 ## Python Log Analytics Pipeline
